@@ -9,6 +9,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from scipy import stats
 import streamlit as st
+from pathlib import Path
 
 # ==============================================================================
 # CONFIGURAÇÃO DA PÁGINA STREAMLIT
